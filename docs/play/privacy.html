@@ -41,14 +41,14 @@ small{color:var(--text2);display:block;margin-top:40px;font-size:13px}
 
 <section>
 <h2>الموقع</h2>
-<p>بنستخدم موقعك عشان نحسب مواقيت الصلاة واتجاه القبلة، والحساب ده بيحصل على الموبايل نفسه. احنا مش بنبعت موقعك لأي حد، ومش بنحطه في النسخة الاحتياطية. اسم منطقتك («المعادي» مثلاً) بيجيبه نظام أندرويد نفسه من خدمة تحديد الأماكن بتاعته. وتقدر تختار مدينتك بإيدك من غير ما تدي التطبيق إذن الموقع خالص.</p>
+<p>بنستخدم موقعك عشان نحسب مواقيت الصلاة واتجاه القبلة، والحساب ده بيحصل على الموبايل نفسه. احنا مش بنبعت موقعك لأي حد، ومش بنحطه في النسخة الاحتياطية. اسم منطقتك («المعادي» مثلاً) بيجيبه نظام موبايلك نفسه (أندرويد أو iOS) من خدمة الأماكن بتاعته. وتقدر تختار مدينتك بإيدك من غير ما تدي التطبيق إذن الموقع خالص.</p>
 </section>
 
 <section>
 <h2>الحساب (اختياري)</h2>
-<p>لو دخلت بحساب Google، بنحفظ نسخة من سجلك وإعداداتك على Google Firebase باسم حسابك، عشان ترجّعها لو غيرت الموبايل. النسخة دي فيها:</p>
+<p>لو دخلت بحساب Google، أو بحساب Apple على الآيفون، بنحفظ نسخة من سجلك وإعداداتك على Google Firebase باسم حسابك، عشان ترجّعها لو غيرت الموبايل. النسخة دي فيها:</p>
 <ul>
-<li>اسمك الأول وإيميل حسابك في Google</li>
+<li>اسمك الأول وإيميل حسابك. مع Apple تقدر تختار «Hide My Email»، وساعتها بيوصلنا إيميل بديل بدل إيميلك</li>
 <li>سجل الصلوات، والختمة ومكان وقوفك في القراءة، والآيات المحفوظة، وأذكارك، وإعداداتك (من غير موقعك)</li>
 </ul>
 <p style="margin-top:8px">محدش غيرك يقدر يشوف النسخة دي، والبيانات بتتنقل متشفّرة. وتقدر تمسح الحساب والنسخة نهائياً في أي وقت من «المزيد ← البروفايل ← مسح الحساب»، أو من <a href="delete-account.html">صفحة مسح الحساب</a>.</p>
@@ -60,8 +60,18 @@ small{color:var(--text2);display:block;margin-top:40px;font-size:13px}
 </section>
 
 <section>
+<h2>الإشعارات</h2>
+<p>الأذان والتذكيرات بتتجهّز على موبايلك نفسه. «أخبار سكينة» (تحديث جديد أو مناسبة) بتوصل عن طريق Firebase Cloud Messaging، وده بيستخدم رقم للجهاز من غير اسمك ولا إيميلك. على الآيفون هي مقفولة لحد ما تفتحها بنفسك، وتقدر تقفلها من الإشعارات في أي وقت.</p>
+</section>
+
+<section>
+<h2>الميكروفون (التسميع)</h2>
+<p>بيشتغل بس لو فتحت التسميع. المراجعة بتحصل على موبايلك، وصوتك مش بيتسجّل ولا بيتبعت لأي حد.</p>
+</section>
+
+<section>
 <h2>الساعة</h2>
-<p>تطبيق الساعة بيستلم المواقيت والإعدادات من موبايلك مباشرةً، عن طريق اتصال أندرويد بين الأجهزة.</p>
+<p>سكينة على الساعة (Wear OS وApple Watch) بتستلم المواقيت والإعدادات من موبايلك مباشرةً، وكمان بتشتغل لوحدها وبتحسب المواقيت عليها.</p>
 </section>
 
 <section>
@@ -79,15 +89,17 @@ small{color:var(--text2);display:block;margin-top:40px;font-size:13px}
 <h1>Privacy Policy</h1>
 <p class="lead">Your data stays on your phone. No ads, no analytics, no tracking.</p>
 <section><h2>On your device</h2><p>Your location, prayer times, prayer record, khatma progress, saved ayat, adhkar and settings are stored on your phone only.</p></section>
-<section><h2>Location</h2><p>Location is used on the device to calculate prayer times and the qibla direction. We never send it to us or to anyone else, and it is not part of the cloud backup. The name of your area is looked up by Android's own geocoding service. You can choose your city manually without granting location permission.</p></section>
-<section><h2>Optional Google account</h2><p>If you sign in with Google, a backup is stored in Google Firebase under your account so you can restore it on another phone. It contains:</p><ul><li>your first name and Google account email</li><li>your prayer record, khatma and reading position, saved ayat, your adhkar and settings (without your location)</li></ul><p style="margin-top:8px">Only you can access it, and it is encrypted in transit. You can delete the account and the backup permanently at any time in the app (المزيد → البروفايل → «مسح الحساب») or via the <a href="delete-account.html">account deletion page</a>.</p></section>
+<section><h2>Location</h2><p>Location is used on the device to calculate prayer times and the qibla direction. We never send it to us or to anyone else, and it is not part of the cloud backup. The name of your area is looked up by your phone's own system service (Android or iOS). You can choose your city manually without granting location permission.</p></section>
+<section><h2>Optional account</h2><p>If you sign in with Google, or with Apple on the iPhone, a backup is stored in Google Firebase under your account so you can restore it on another phone. It contains:</p><ul><li>your first name and account email (with Apple you can choose Hide My Email, and we only get the relay address)</li><li>your prayer record, khatma and reading position, saved ayat, your adhkar and settings (without your location)</li></ul><p style="margin-top:8px">Only you can access it, and it is encrypted in transit. You can delete the account and the backup permanently at any time in the app (المزيد → البروفايل → «مسح الحساب») or via the <a href="delete-account.html">account deletion page</a>.</p></section>
 <section><h2>Internet</h2><p>The app downloads recitations, adhan voices and mushaf fonts from their sources (mp3quran.net, everyayah.com, aladhan.com, qurancdn.com and others), and fetches gold and currency prices for the zakat calculator. No personal data is sent with these requests.</p></section>
-<section><h2>Wear OS</h2><p>The watch app receives prayer times and settings directly from your phone over Android's device-to-device connection.</p></section>
+<section><h2>Notifications</h2><p>The adhan and reminders are planned on your phone. “Sakina news” (an update or an occasion) arrives through Firebase Cloud Messaging, which uses a device identifier without your name or email. On the iPhone it is off until you turn it on, and you can turn it off at any time in the notification settings.</p></section>
+<section><h2>Microphone (recitation check)</h2><p>Used only when you open the recitation check. It runs on your phone; your voice is never recorded or sent.</p></section>
+<section><h2>Watch</h2><p>Sakina on the watch (Wear OS and Apple Watch) receives prayer times and settings directly from your phone, and can also work on its own, calculating the times on the watch.</p></section>
 <section><h2>Children</h2><p>Sakina is not directed at children under 13 and does not knowingly collect their data.</p></section>
 <section><h2>Contact</h2><p><a href="mailto:amir.dev.apps@gmail.com">amir.dev.apps@gmail.com</a></p></section>
 </div>
 
-<small>سكينة من Off Brief (أمير محمد) · Sakina by Off Brief (Amir Mohamed)<br>آخر تحديث: 30 نوفمبر 2026 · Last updated: 30 November 2026</small>
+<small>سكينة من Off Brief (أمير محمد) · Sakina by Off Brief (Amir Mohamed)<br>آخر تحديث: 22 ديسمبر 2026 · Last updated: 22 December 2026</small>
 </main>
 </body>
 </html>
