@@ -7,23 +7,23 @@
 <p align="center"><b>الصلاة والقرآن والأذكار، من غير دوشة.</b><br>
 أبلكيشن هادي لكل يوم على أندرويد، وعلى ساعتك كمان. من غير إعلانات، ومن غير تتبّع، ومن غير اشتراك.</p>
 
-<p align="center"><a href="https://github.com/amirmhmdart/Sakina/releases/latest"><b>⬇︎ نزّل سكينة ⁦1.1.7⁩ للموبايل والساعة</b></a><br>
-<sub>قريبًا على Google Play · اللي مسطّب نسخة قديمة هيوصله التحديث جوه الأبلكيشن</sub></p>
+<p align="center"><a href="https://play.google.com/store/apps/details?id=app.sakina.app"><b>نزّل سكينة للموبايل من Google Play</b></a><br>
+<sub>نسخة الساعة لسه في مراجعة Google، ومتاحة دلوقتي من <a href="https://github.com/amirmhmdart/Sakina/releases/latest">GitHub</a></sub></p>
 
 ## سكينة في 8 شاشات
 
 <table>
 <tr>
-<td align="center"><img src="docs/screens/01.jpg" width="200" alt="صلاتك في وقتها، بالدقيقة"></td>
-<td align="center"><img src="docs/screens/02.jpg" width="200" alt="هادي، من غير إعلانات"></td>
-<td align="center"><img src="docs/screens/03.jpg" width="200" alt="أذان بيوصلك، والشاشة بتنوّر لآخره"></td>
-<td align="center"><img src="docs/screens/04.jpg" width="200" alt="المصحف زي المطبوع، 604 صفحة"></td>
+<td align="center"><img src="docs/screens/01.jpg" width="200" alt="كل صلاة في وقتها، ومن غير إعلانات"></td>
+<td align="center"><img src="docs/screens/02.jpg" width="200" alt="صفحة المصحف زي ما حافظها، 604 صفحة"></td>
+<td align="center"><img src="docs/screens/03.jpg" width="200" alt="اسمع الآية وعينك عليها"></td>
+<td align="center"><img src="docs/screens/04.jpg" width="200" alt="سمّع من حفظك وسكينة تسمعك، من غير نت"></td>
 </tr>
 <tr>
-<td align="center"><img src="docs/screens/05.jpg" width="200" alt="سمّع من حفظك، والكلمة بتظهر لما تقولها"></td>
+<td align="center"><img src="docs/screens/05.jpg" width="200" alt="الأذان بيوصلك والموبايل مقفول"></td>
 <td align="center"><img src="docs/screens/06.jpg" width="200" alt="كل ذكر بمصدره"></td>
-<td align="center"><img src="docs/screens/07.jpg" width="200" alt="الأذان على إيدك، تطبيق لساعة Wear OS"></td>
-<td align="center"><img src="docs/screens/08.jpg" width="200" alt="السيرة صفحة صفحة، وكل حديث بمصدره"></td>
+<td align="center"><img src="docs/screens/07.jpg" width="200" alt="على إيدك وعلى شاشتك: ساعة Wear OS وwidgets"></td>
+<td align="center"><img src="docs/screens/08.jpg" width="200" alt="ومعاك طول السنة: التقويم الهجري والقبلة والختمة والعمرة والحج"></td>
 </tr>
 </table>
 
@@ -45,7 +45,7 @@
 
 ## على شاشتك الرئيسية
 
-<p align="center"><img src="docs/widgets.jpg" width="640" alt="من widgets سكينة: الصلاة الجاية، والخمس صلوات، ورحلة الشمس، وآية اليوم، وذكر الوقت"></p>
+<p align="center"><img src="docs/widgets.jpg" width="640" alt="من widgets سكينة: الساعة والقوس، والصلاة الجاية، والخمس صلوات، ورحلة الشمس، وآية اليوم، وذكر الوقت، و«صلّيت»"></p>
 
 12 widget بيقولولك أذّن من كام دقيقة، وباقي كام على الإقامة، والشمس فين دلوقتي.
 
@@ -68,7 +68,7 @@
 
 لساعات **Wear OS 3 وأحدث** (Galaxy Watch4 وأحدث، Pixel Watch، TicWatch، OnePlus Watch…). الأذان بيوصل على إيدك حتى لو الموبايل بعيد، و«صلّيت» بتتزامن مع الموبايل.
 
-<sub>كل الصور دي شاشات سكينة الحقيقية.</sub>
+<sub>الشاشات حقيقية من سكينة 1.1.8، وهي في مراجعة Google دلوقتي. نسخة 1.1.7 المتاحة شكلها على الساعة مختلف شوية، وويدجت «الساعة والقوس» نازل مع 1.1.8.</sub>
 
 ## الجديد في 1.1.7
 
@@ -83,9 +83,11 @@
 
 ## التثبيت
 
-**على الموبايل:** نزّل `sakina-1.1.7.apk` من [الـ Releases](https://github.com/amirmhmdart/Sakina/releases/latest) وافتحه. أندرويد هيطلب منك تسمح بالتثبيت من المصدر ده مرة واحدة. النسخ الجديدة بتتثبّت فوق القديمة وبياناتك زي ما هي.
+**على الموبايل:** نزّل سكينة من [Google Play](https://play.google.com/store/apps/details?id=app.sakina.app)، والتحديثات هتوصلك منه لوحدها.
 
-**لما سكينة تنزل على Google Play:** نسخة Play ليها مفتاح مختلف، فمش هتتثبّت فوق نسخة GitHub. انقلها مرة واحدة: من «البروفايل» سجّل دخول بجوجل ودوس «احفظ دلوقتي»، امسح سكينة من الموبايل والساعة، نزّلها من Play وسجّل دخول بنفس الحساب.
+**من غير Google Play:** نزّل `sakina-1.1.7.apk` من [الـ Releases](https://github.com/amirmhmdart/Sakina/releases/latest) وافتحه. أندرويد هيطلب منك تسمح بالتثبيت من المصدر ده مرة واحدة. النسخ الجديدة بتتثبّت فوق القديمة وبياناتك زي ما هي.
+
+**لو عندك نسخة GitHub وعايز تنقل لـ Google Play:** نسخة Play ليها مفتاح مختلف، فمش هتتثبّت فوقها. انقلها مرة واحدة: من «البروفايل» سجّل دخول بجوجل ودوس «احفظ دلوقتي»، امسح سكينة من الموبايل، نزّلها من Play وسجّل دخول بنفس الحساب. **لو بتستخدم سكينة على ساعتك، استنى لحد ما نسخة الساعة تنزل على Play،** وانقل الاتنين مع بعض.
 
 **على الساعة** (ثبّت سكينة على الموبايل الأول):
 
@@ -134,7 +136,7 @@ adb install sakina-wear-1.1.7.apk
 
 ## English
 
-**Sakina** is a calm prayer, Qur'an and adhkar app for Android and Wear OS. No ads, no tracking, no subscription. Built with Flutter (phone) and Jetpack Compose (watch). **Current version: 1.1.7.** Google Play is coming soon.
+**Sakina** is a calm prayer, Qur'an and adhkar app for Android and Wear OS. No ads, no tracking, no subscription. Built with Flutter (phone) and Jetpack Compose (watch). **Current version: 1.1.7.** The phone app is on [Google Play](https://play.google.com/store/apps/details?id=app.sakina.app); the watch app is still in Google's review and is available from [Releases](https://github.com/amirmhmdart/Sakina/releases/latest).
 
 ### Features
 
@@ -150,8 +152,9 @@ adb install sakina-wear-1.1.7.apk
 
 ### Install
 
-- **Phone**: download `sakina-1.1.7.apk` from [Releases](https://github.com/amirmhmdart/Sakina/releases/latest) and open it. Updates install over the previous version and keep your data.
-- **Moving to Google Play** (once it's live): the Play build is signed with a different key, so it won't install over a GitHub copy. In Profile, sign in with Google and tap «احفظ دلوقتي» (back up), uninstall Sakina from the phone and the watch, install it from Play and sign in with the same account.
+- **Phone**: get it from [Google Play](https://play.google.com/store/apps/details?id=app.sakina.app). Updates arrive on their own.
+- **Without Google Play**: download `sakina-1.1.7.apk` from [Releases](https://github.com/amirmhmdart/Sakina/releases/latest) and open it. Updates install over the previous version and keep your data.
+- **Moving from the GitHub copy to Google Play**: the Play build is signed with a different key, so it won't install over a GitHub copy. In Profile, sign in with Google and tap «احفظ دلوقتي» (back up), uninstall Sakina from the phone, install it from Play and sign in with the same account. **If you use Sakina on your watch, wait until the watch app is on Play too** and move both together.
 - **Watch** (install the phone app first): in Settings › About watch › Software tap *Software version* 5 times. In Developer options turn on *ADB debugging* and *Wireless debugging*, then choose *Pair new device* and run the three commands above.
 
 ### Build
