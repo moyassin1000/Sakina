@@ -237,7 +237,7 @@ class Notify {
     }
   }
 
-  /// Rebuild the next 4 days of alarms from the current settings. Called on launch and after any settings change.
+  /// Rebuild the next 10 days of prayer alarms from the current settings. Called on launch and after any settings change.
   static Future<void> rescheduleAll() async {
     final s = Settings.I;
     // only the scheduled ones: an adhan that is ringing right now keeps ringing
