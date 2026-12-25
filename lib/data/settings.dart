@@ -266,18 +266,31 @@ class Settings extends ChangeNotifier {
   }
 
   void _rollDay() {
-    final today = DateTime.now().toIso8601String().substring(0, 10);
-    if (prayedDay != today) {
-      // a full day of five prayers keeps the streak going
-      if (prayedToday.values.where((v) => v).length >= 5) {
-        streak = streakDay.isEmpty ? 1 : streak + 1;
+    final now = DateTime.now();
+    final today = dayKey(now);
+    if (prayedDay == today) return;
+
+    if (prayedDay.isNotEmpty) {
+      final midnight = DateTime(now.year, now.month, now.day);
+      final yesterday = dayKey(midnight.subtract(const Duration(days: 1)));
+      final completed = prayedToday.values.where((v) => v).length >= 5;
+
+      // Only yesterday can extend the current streak. If the app was not opened for
+      // one or more full days, do not silently count that gap as consecutive worship.
+      if (prayedDay == yesterday && completed) {
+        final dayBeforeYesterday = dayKey(midnight.subtract(const Duration(days: 2)));
+        // A completed yesterday starts a new streak unless the previously counted
+        // day was the day immediately before it.
+        streak = streakDay == dayBeforeYesterday ? streak + 1 : 1;
         streakDay = prayedDay;
-      } else if (prayedDay.isNotEmpty) {
+      } else {
         streak = 0;
+        streakDay = '';
       }
-      prayedDay = today;
-      prayedToday = {};
     }
+
+    prayedDay = today;
+    prayedToday = {};
   }
 
   /// Called after a prayer is marked, so the watch hears about it (set in main.dart).
