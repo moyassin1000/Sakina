@@ -1,0 +1,13 @@
+{
+  "about": "أول يوم في الشهر الهجري في كل بلد، زي ما أعلنته الجهة الرسمية في البلد نفسها. كل سطر لازم يكون معاه مين أعلن ولينك الإعلان، وسكينة بتتجاهل أي سطر ناقص. اللي مش مكتوب هنا بيفضل بحساب أم القرى.",
+  "countries": {
+    "EG": {
+      "1447-9": {"start": "2026-02-19", "by": "دار الإفتاء المصرية", "url": "https://www.dar-alifta.org/ar/articles/details/11039/"},
+      "1447-10": {"start": "2026-03-20", "by": "دار الإفتاء المصرية", "url": "https://www.dar-alifta.org/ar/articles/details/11079/"},
+      "1448-4": {"start": "2026-09-13", "by": "دار الإفتاء المصرية", "url": "https://www.dar-alifta.org/ar/articles/details/12415/"},
+      "1448-5": {"start": "2026-10-12", "by": "دار الإفتاء المصرية", "url": "https://www.dar-alifta.org/ar/articles/details/12468/"},
+      "1448-6": {"start": "2026-11-11", "by": "دار الإفتاء المصرية", "url": "https://www.dar-alifta.org/ar/articles/details/12529/"},
+      "1448-7": {"start": "2026-12-10", "by": "دار الإفتاء المصرية", "url": "https://www.dar-alifta.org/ar/articles/details/12627/"}
+    }
+  }
+}
