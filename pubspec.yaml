@@ -94,8 +94,3 @@ flutter:
     - family: Naskh
       fonts:
         - asset: assets/fonts/NotoNaskhArabic.ttf
-    - family: UthmanTN
-      fonts:
-        - asset: assets/fonts/UthmanTN1-Ver10.otf
-        - asset: assets/fonts/UthmanTN1B-Ver10.otf
-          weight: 700
