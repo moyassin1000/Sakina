@@ -17,6 +17,10 @@ jobs:
     name: Analyze and test
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    env:
+      # Prayer calculations are displayed in the device's local timezone.
+      # Use Egypt's timezone in CI so the reference test matches Egyptian wall time.
+      TZ: Africa/Cairo
     steps:
       - name: Check out source
         uses: actions/checkout@v4
