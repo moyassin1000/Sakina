@@ -1,0 +1,47 @@
+name: Flutter checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: flutter-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  analyze-and-test:
+    name: Analyze and test
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      # Prayer calculations are displayed in the device's local timezone.
+      # Use Egypt's timezone in CI so the reference test matches Egyptian wall time.
+      TZ: Africa/Cairo
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Install dependencies
+        run: flutter pub get
+
+      - name: Analyze Dart and Flutter code
+        run: flutter analyze --no-pub --no-fatal-infos --no-fatal-warnings
+
+      # The full widget golden suite depends on licensed fonts and visual snapshots
+      # that are intentionally not stored in this public repository. Keep CI focused
+      # on deterministic, self-contained regression tests.
+      - name: Test prayer streak rollover
+        run: flutter test --no-pub test/streak_test.dart
+
+      - name: Test prayer-time calculations
+        run: flutter test --no-pub test/prayer_times_test.dart

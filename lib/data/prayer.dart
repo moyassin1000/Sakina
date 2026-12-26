@@ -52,7 +52,8 @@ class PrayerEngine {
 
   static DayTimes forDate(DateTime day, [Settings? settings]) {
     final s = settings ?? Settings.I;
-    final sig = '${s.lat},${s.lng},${s.method},${s.hanafiAsr},${s.offsets},${s.highLat},${s.fajrAngle},${s.ishaAngle},${s.ishaInterval},${s.ramadanIsha},${s.dstShift}';
+    final localZone = DateTime.now();
+    final sig = '${s.lat},${s.lng},${s.method},${s.hanafiAsr},${s.offsets},${s.highLat},${s.fajrAngle},${s.ishaAngle},${s.ishaInterval},${s.ramadanIsha},${s.dstShift},${localZone.timeZoneName},${localZone.timeZoneOffset.inMinutes}';
     if (sig != _sig) {
       _cache.clear();
       _sig = sig;

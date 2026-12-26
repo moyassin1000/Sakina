@@ -23,16 +23,16 @@ class SK {
   static const sep = Color(0x14FFFFFF);
 
   static const ui = 'Plex';
-  /// KFGQPC Uthman Taha Naskh: the mushaf hand, made for adhkar, duas and hadith.
-  static const dhikr = 'UthmanTN';
-  /// Titles in a mushaf hand (surah names, «ختمت القرآن»): KFGQPC Uthman Taha Naskh. The Qur'an
-  /// text itself is always the printed Madinah page fonts (data/mushaf.dart).
-  static const quran = dhikr;
   static const naskh = 'Naskh';
+  /// The bundled Noto Naskh font is the redistributable fallback for adhkar, duas and hadith.
+  /// KFGQPC's Uthman fonts are intentionally not bundled while redistribution permission is pending.
+  static const dhikr = naskh;
+  /// The printed Madinah mushaf page fonts are loaded separately by data/mushaf.dart.
+  static const quran = dhikr;
 
   /// Qur'an text style. Words are never stretched (no justify), the line height is mushaf-like.
   static TextStyle q(double size, {Color c = pearl, double h = 2.05}) =>
-      TextStyle(fontFamily: quran, fontFamilyFallback: const [dhikr, naskh], fontSize: size, height: h, color: c);
+      TextStyle(fontFamily: quran, fontFamilyFallback: const [ui], fontSize: size, height: h, color: c);
 
   static ThemeData theme({bool still = false}) {
     final base = ThemeData(

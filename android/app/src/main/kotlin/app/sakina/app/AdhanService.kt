@@ -74,7 +74,14 @@ object Adhan {
             try {
                 am.setAlarmClock(AlarmManager.AlarmClockInfo(t, show), pi)
             } catch (_: SecurityException) {
-                am.setExactAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, t, pi)
+                // Some Android builds deny exact alarms even when the app declared the
+                // permission. Try an exact idle-allowed alarm, then keep a best-effort
+                // inexact alarm as the final fallback so the prayer is not silently lost.
+                try {
+                    am.setExactAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, t, pi)
+                } catch (_: SecurityException) {
+                    am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, t, pi)
+                }
             }
             n++
         }
