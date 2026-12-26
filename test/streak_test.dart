@@ -8,8 +8,10 @@ void main() {
   DateTime day(DateTime fromToday, int offset) =>
       DateTime(fromToday.year, fromToday.month, fromToday.day).add(Duration(days: offset));
 
+  const obligatoryPrayers = ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'];
+
   Map<String, bool> completedPrayers([int count = 5]) => {
-        for (var i = 0; i < count; i++) 'prayer$i': true,
+        for (final prayer in obligatoryPrayers.take(count)) prayer: true,
       };
 
   setUp(() async {
@@ -87,6 +89,37 @@ void main() {
 
     expect(settings.streak, 1);
     expect(settings.streakDay, Settings.dayKey(yesterday));
+  });
+
+  test('does not count unrelated entries as obligatory prayers', () async {
+    final today = DateTime.now();
+    final yesterday = day(today, -1);
+    settings
+      ..streak = 6
+      ..streakDay = Settings.dayKey(day(today, -2))
+      ..prayedDay = Settings.dayKey(yesterday)
+      ..prayedToday = {'fajr': true, 'dhuhr': true, 'asr': true, 'maghrib': true, 'other': true};
+
+    await settings.save();
+
+    expect(settings.streak, 0);
+    expect(settings.streakDay, isEmpty);
+  });
+
+  test('a prayer marked just after midnight is kept in the new day', () async {
+    final today = DateTime.now();
+    final yesterday = day(today, -1);
+    settings
+      ..streak = 4
+      ..streakDay = Settings.dayKey(day(today, -2))
+      ..prayedDay = Settings.dayKey(yesterday)
+      ..prayedToday = {'dhuhr': true, 'asr': true, 'maghrib': true, 'isha': true};
+
+    await settings.markPrayed('fajr', true);
+
+    expect(settings.prayedDay, Settings.dayKey(today));
+    expect(settings.prayedToday, {'fajr': true});
+    expect(settings.streak, 0);
   });
 
   test('does not roll or clear prayer progress twice on the same day', () async {
